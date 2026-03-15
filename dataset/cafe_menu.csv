@@ -1,0 +1,27 @@
+item,price,rating,category
+espresso,120,4.6,coffee
+latte,180,4.5,coffee
+cappuccino,200,4.7,coffee
+cold coffee,220,4.4,coffee
+mocha,210,4.6,coffee
+filter coffee,100,4.8,coffee
+burger,250,4.3,fastfood
+pizza,350,4.6,fastfood
+sandwich,150,4.2,snacks
+fries,130,4.1,snacks
+brownie,120,4.5,dessert
+ice cream,160,4.4,dessert
+punugulu,90,4.6,andhra_snack
+mirchi bajji,70,4.5,andhra_snack
+garelu,80,4.7,andhra_snack
+pesarattu,120,4.6,andhra_snack
+upma pesarattu,140,4.7,andhra_snack
+badam milk,90,4.6,beverage
+rose milk,80,4.4,beverage
+lemon soda,70,4.3,beverage
+sweet lassi,90,4.5,beverage
+mango lassi,110,4.6,beverage
+buttermilk,60,4.4,beverage
+chocolate milkshake,150,4.7,beverage
+oreo milkshake,170,4.8,beverage
+strawberry milkshake,160,4.6,beverage
